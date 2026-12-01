@@ -33,3 +33,5 @@ Second-year B.Tech Computer Science (AI & ML) undergraduate building **full-stac
 ### 🔗 Live Proof of Work
 - 🔍 **[View All My Merged Open-Source PRs](https://github.com/pulls?q=is%3Apr+author%3Asuryanshasayth936-ux+is%3Amerged)**
 - 💻 **[LeetCode Profile (`Suryansha_Sayth`)](https://leetcode.com/u/Suryansha_Sayth)**
+- 💻 **[CodeForces Profile (`Suryansha_Sayth`)](https://codeforces.com/profile/Suryansha_Sayth)**
+
