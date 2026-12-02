@@ -5,7 +5,7 @@ Second-year B.Tech Computer Science (AI & ML) undergraduate building **full-stac
 - 🔭 **Currently Building:** A **Real-Time Collaborative Code Execution & DSA Sandbox** using WebSockets and isolated Docker containers for safe C++/Python execution.
 - 🌱 **Open-Source Impact:** **7 merged pull requests** in [`stdlib-js/stdlib`](https://github.com/stdlib-js/stdlib) (migrating `scalar2ndarray` to typed `Tensor0D` constructors) and active contributor to [`sympy/sympy`](https://github.com/sympy/sympy) (refactoring $n \times n$ block matrix `_eval_determinant`).
 - 🏆 **Competitive Programming:** ICPC India Preliminary Round 2026 (**Team QUBit**) · **100/100** in AMCAT Automata.
-- 📫 **Reach Me:** [suryanshseth936@gmail.com](mailto:suryanshseth936@gmail.com) · [LinkedIn](https://linkedin.com/in/suryansh-seth-1b3b53380) · [LeetCode](https://leetcode.com/u/Suryansha_Sayth)
+- 📫 **Reach Me:** [suryanshseth936@gmail.com](mailto:suryanshseth936@gmail.com) · [LinkedIn](https://www.linkedin.com/in/suryansh-seth-dev/) · [LeetCode](https://leetcode.com/u/Suryansha_Sayth)
 
 ---
 
